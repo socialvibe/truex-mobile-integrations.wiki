@@ -26,13 +26,13 @@ Fetches the ad unit based on the creative URL, ad parameters and slot type.
 
 ### start()
 
-`void start(ViewGroup viewGroup)`
+`void start(ViewGroup baseView)`
 
 Start should be called after `init()` and when the base view is prepped and ready to show an ad.
 
-| Name      | Description                                             |
-|:----------|:--------------------------------------------------------|
-| viewGroup | The parent ViewGroup that will contain the TruexAdView. |
+| Name     | Description                                             |
+|:---------|:--------------------------------------------------------|
+| baseView | The parent ViewGroup that will contain the TruexAdView. |
 
 ### stop()
 
