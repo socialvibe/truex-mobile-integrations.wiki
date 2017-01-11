@@ -74,8 +74,6 @@ See **addEventListener** for the explanation of the parameters.
 
 ### IEventEmitter
 
-Interface for an event emitter.
-
 ```java
 public interface IEventEmitter {
     void emit(String name, Map<String, ?> data);
@@ -92,9 +90,9 @@ public interface IEventHandler {
 }
 ```
 
-| Name            | Description                                        |
-|:----------------|:---------------------------------------------------|
-| data (optional) | Contains data that is emitted by an IEventEmitter. |
+| Name            | Description                               |
+|:----------------|:------------------------------------------|
+| data (optional) | Data that is emitted by an IEventEmitter. |
 
 
 
@@ -104,7 +102,7 @@ public interface IEventHandler {
 
 ### Ad Constants
 
-Access via prefix: `TruexAdRenderer.NAME_OF_SLOT`
+`TruexAdRenderer.NAME_OF_SLOT`
 
 | Name    | Type   |
 |---------|--------|
@@ -113,7 +111,7 @@ Access via prefix: `TruexAdRenderer.NAME_OF_SLOT`
 
 ### Event Constants
 
-Access via prefix: `TruexAdRenderer.NAME_OF_EVENT`
+`TruexAdRenderer.NAME_OF_EVENT`
 
 | Name             | Type   |
 |:-----------------|:-------|
@@ -123,10 +121,4 @@ Access via prefix: `TruexAdRenderer.NAME_OF_EVENT`
 | NO_ADS_AVAILABLE | String |
 | AD_FREE_POD      | String |
 | POPUP_WEBSITE    | String |
-
-
-
-
-
-
 
