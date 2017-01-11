@@ -1,10 +1,10 @@
 ## Android Renderer - Getting Started
 
-The first step is to fetch the latest version of the TruexAdRenderer. The easiest way to add the TruexRenderer as a
-dependency is via Maven. The renderer will be maintained and distributed via Github.
+The first step is to fetch the latest version of the TruexAdRenderer. The easiest way to add the TruexAdRenderer is via
+Maven. The renderer will be maintained and distributed on Github.
 
 
-### Adding the Renderer Dependency
+### Adding the Renderer
 
 In your app's `build.gradle`:
 
@@ -12,7 +12,7 @@ In your app's `build.gradle`:
 2. Under `dependencies`, add `compile 'com.truex.TruexAdRenderer:1.0.0'`
 
 
-#### Sample app's build.gradle
+#### Example app's build.gradle
 
 ```
 apply plugin: 'com.android.application'
