@@ -102,7 +102,7 @@ public interface IEventHandler {
 
 ### Ad Constants
 
-`TruexAdRenderer.NAME_OF_SLOT`
+`TruexAdRendererConstants.NAME_OF_SLOT`
 
 | Name    | Type   |
 |---------|--------|
@@ -111,7 +111,7 @@ public interface IEventHandler {
 
 ### Event Constants
 
-`TruexAdRenderer.NAME_OF_EVENT`
+`TruexAdRendererConstants.NAME_OF_EVENT`
 
 | Name             | Type   |
 |:-----------------|:-------|
