@@ -44,7 +44,7 @@ repositories {
 dependencies {
     compile fileTree(include: ['*.jar'], dir: 'libs')
     compile 'com.android.support:appcompat-v7:25.1.0'
-    compile 'com.truex:TruexAdRenderer:1.0.0'
+    compile 'com.truex:TruexAdRenderer:1.0.1'
 }
 ```
 
