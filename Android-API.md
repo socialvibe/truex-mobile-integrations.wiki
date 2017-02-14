@@ -121,4 +121,8 @@ public interface IEventHandler {
 | NO_ADS_AVAILABLE | String |
 | AD_FREE_POD      | String |
 | POPUP_WEBSITE    | String |
+| SKIP_CARD_SHOWN  | String |
+| OPT_IN           | String |
+| OPT_OUT          | String |
+| USER_CANCEL      | String |
 
