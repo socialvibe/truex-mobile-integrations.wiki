@@ -126,3 +126,36 @@ public interface IEventHandler {
 | OPT_OUT          | String |
 | USER_CANCEL      | String |
 
+### AD_COMPLETED Event
+
+Event payload:
+
+```json
+{
+  "timeSpentOnEngagement": 30
+}
+```
+
+### AD_ERROR Event
+
+Event payload:
+
+```json
+{
+  "message": "error message"
+}
+```
+
+
+### OPT_OUT Event
+
+* used to determine if the OPT_OUT was due to a timeout or whether the user manually chose to opt out
+
+Event payload:
+
+```json
+{
+  "userInitiated": true|false
+}
+```
+
