@@ -126,6 +126,16 @@ public interface IEventHandler {
 | OPT_OUT          | String |
 | USER_CANCEL      | String |
 
+### AD_STARTED Event
+
+Event payload:
+
+```json
+{
+  "campaignName": "campaign name"
+}
+```
+
 ### AD_COMPLETED Event
 
 Event payload:
@@ -146,6 +156,17 @@ Event payload:
 }
 ```
 
+
+### OPT_IN Event
+
+Event payload:
+
+```json
+{
+  "campaignName": "campaign name",
+  "creativeID": 123
+}
+```
 
 ### OPT_OUT Event
 
