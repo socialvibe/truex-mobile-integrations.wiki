@@ -2,7 +2,10 @@
 
 ### Android Integrations
 
+
 Please refer to the [Android Getting Started][android] guide.
+
+> **Current Version**: `compile 'com.truex:TruexAdRenderer:1.0.3'`
 
 
 ### iOS Integrations
