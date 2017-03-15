@@ -9,7 +9,7 @@ Maven. The renderer will be maintained and distributed on Github.
 In your app's `build.gradle`:
 
 1. Under `repositories`, add a new maven entry with the url: <https://raw.github.com/socialvibe/truex-mobile-integrations/android>
-2. Under `dependencies`, add `compile 'com.truex:TruexAdRenderer:1.0.2'`
+2. Under `dependencies`, add `compile 'com.truex:TruexAdRenderer:1.0.3'`
 
 
 #### Example app's build.gradle
@@ -44,7 +44,7 @@ repositories {
 dependencies {
     compile fileTree(include: ['*.jar'], dir: 'libs')
     compile 'com.android.support:appcompat-v7:25.1.0'
-    compile 'com.truex:TruexAdRenderer:1.0.2'
+    compile 'com.truex:TruexAdRenderer:1.0.3'
 }
 ```
 
