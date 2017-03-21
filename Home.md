@@ -5,7 +5,7 @@
 
 Please refer to the [Android Getting Started][android] guide.
 
-> **Current Version**: `compile 'com.truex:TruexAdRenderer:1.0.4'`
+> **Current Version**: `compile 'com.truex:TruexAdRenderer:1.0.5'`
 
 
 ### iOS Integrations
