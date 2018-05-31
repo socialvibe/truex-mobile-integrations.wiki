@@ -61,7 +61,7 @@ Here is [an example][example] of an android activity that uses the TruexAdRender
 ### API Documentation
 
 The [API Doc][api] outlines all of the publicly accessible methods on the renderer. For more detail on when certain
-methods should be called, please refer to the *Proposed DeltaRenderer* documentation created by Jesse Albini.
+methods should be called, please refer to the *TruexAdRenderer* documentation created by Jesse Albini.
 
 
 [example]: https://github.com/socialvibe/truex-mobile-integrations/wiki/Android-Integration-Example
