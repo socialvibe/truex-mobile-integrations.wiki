@@ -1,42 +1,68 @@
-## Android Renderer - Getting Started
+# Android Getting Started
 
-The first step is to fetch the latest version of the TruexAdRenderer. The easiest way to add the TruexAdRenderer is via
-Maven. The renderer will be maintained and distributed on Github.
+Documentation and reference apps for true[X]'s Android / Fire TV-based integration library. It is a common library that works across Android mobile, Androiv TV, and Fire TV platforms.
 
+The current version of the integration API documentation can be found here: [TruexAdRenderer-Android Documentation](DOCS.md). It outlines how to use the TruexAdRenderer. Included within the documentation is a description of the public API for the TruexAdRenderer as well as a description of the event flow.
+
+## Getting Started
+
+The first step is to fetch the latest version of the TruexAdRenderer. The easiest way to add the TruexAdRenderer is via Maven. true[X] manages its Maven repository on Amazon S3.
 
 ### Adding the Renderer
 
-Add the maven repository to your build.gradle
+In your app's `build.gradle`:
 
-```
-repositories {
-    maven {
-        url "https://s3.amazonaws.com/android.truex.com/maven"
-    }
-}
-```
-
-Add the TAR dependency to your project
-```
-    // We recommend using a specific version, but using the latest patch release for any critical hotfixes
-    implementation 'com.truex:TruexAdRenderer-Mobile:2.0.+
-```
+1. Under `repositories`, add a new maven entry with the url: <https://s3.amazonaws.com/android.truex.com/tar/prod/maven>
+2. Under `dependencies`, add `implement 'com.truex:TruexAdRenderer-Android:2.8.2'`
+    * Be sure to replace the version number with whatever the current latest one is.
 
 #### Example app's build.gradle
-See: https://github.com/socialvibe/truex-android-mobile-reference-app/blob/master/ReferenceApp/build.gradle
+
+```
+apply plugin: 'com.android.application'
+
+android {
+    compileSdkVersion 30
+    defaultConfig {
+        applicationId "com.example.demoapp"
+        minSdkVersion 17
+        targetSdkVersion 30
+        versionCode 1
+        versionName "1.0"
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+        }
+    }
+}
+
+repositories {
+    maven {
+        url "https://s3.amazonaws.com/android.truex.com/tar/prod/maven"
+    }
+}
+
+dependencies {
+    implementation fileTree(include: ['*.jar'], dir: 'libs')
+    implementation 'com.android.support:appcompat-v7:26.1.0'
+    implementation 'com.truex:TruexAdRenderer-Android:2.8.2'
+}
+```
 
 * * *
 
 ## Next Steps
 
+### Mobile Example
 
-### Integration Example
+Here is [a mobile example](https://github.com/socialvibe/truex-android-mobile-reference-app) of a minimal android application that uses the TruexAdRenderer.
 
-Here is [an example][example] of an android activity that uses the TruexAdRenderer.
+### Google Ad Manager (GAM) DAI SDK Integration Example
 
+Here is a [reference application](https://github.com/socialvibe/truex-android-google-ad-manager-reference-app) that outlines how to use the Google Ad Manager (GAM) DAI SDK with the TruexAdRenderer.
 
-[example]: https://github.com/socialvibe/truex-android-mobile-reference-app
+### React Native Example
 
-
-
-
+Here is a [reference application](https://github.com/socialvibe/Tinkerbell) that demonstrates how to use the renderer within a React Native application, by wrapping the renderer in a React module.
