@@ -1,0 +1,1 @@
+The current version of the integration API documentation can be found here: [TruexAdRenderer-Android Documentation](DOCS.md). It outlines how to use the TruexAdRenderer. Included within the documentation is a description of the public API for the TruexAdRenderer as well as a description of the event flow.
